@@ -3,6 +3,7 @@
 
 ```diff
 + 👨‍💻 I'm passionate about learning and giving life to ideas, you can check some of them in the pinned section.
+- ⚛️ Huge interest in quantum physics and computing, currently contributing to open source projects on those topics
 - 🛠️ Web3 enthusiast! I participated in the Chainlink Smart Contract bootcamp (Apr2024), also studied Rust with Ackee Blockchain Security (Oct2024).
 - 🛠️ Currently expanding my knowledge with a Deep Learning and Computer Vision Post-Grad (May2025 - Ongoing).
 ! 📫 Feel free to get in touch! you will find my contact below.
